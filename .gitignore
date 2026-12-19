@@ -1,0 +1,50 @@
+
+# Compiled Java classes
+*.class
+
+# Build output
+target/
+build/
+out/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Gradle
+.gradle/
+
+# Maven wrapper - keep these files
+# mvnw
+# mvnw.cmd
+# .mvn/
+
+# Java crash logs
+hs_err_pid*
+replay_pid*
+
+# Logs
+*.log
+logs/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary files
+*.tmp
+*.swp
+*.bak
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# JavaFX native libraries (if downloaded locally)
+*.dll
+*.so
+*.dylib

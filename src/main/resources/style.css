@@ -1,0 +1,71 @@
+
+.root {
+    -fx-background-color: white;
+    -fx-font-family: "Segoe UI";
+    -fx-font-size: 13px;
+}
+
+/* Top input bar */
+.input-bar {
+    -fx-background-color: white;
+    -fx-padding: 14px;
+    -fx-border-color: #E5E7EB;
+    -fx-border-width: 0 0 1 0;
+}
+
+/* Directory text field */
+.directory-field {
+    -fx-background-color: white;
+    -fx-border-color: #D1D5DB;
+    -fx-border-width: 1.2px;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 9px 12px;
+    -fx-font-size: 13px;
+    -fx-text-fill: #202020;
+    -fx-prompt-text-fill: #9CA3AF;
+}
+
+.directory-field:hover {
+    -fx-border-color: #9CA3AF;
+}
+
+.directory-field:focused {
+    -fx-border-color: #2563EB;
+    -fx-border-width: 1.8px;
+    -fx-background-color: #FFFFFF;
+}
+
+/* Start button */
+.start-button {
+    -fx-background-color: #2563EB;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-padding: 10px 22px;
+    -fx-background-radius: 6px;
+    -fx-cursor: hand;
+}
+
+.start-button:hover {
+    -fx-background-color: #1D4ED8;
+}
+
+.start-button:focused {
+    -fx-border-color: #93C5FD;
+    -fx-border-width: 2px;
+    -fx-border-radius: 6px;
+}
+
+.start-button:pressed {
+    -fx-background-color: #1E40AF;
+}
+
+/* TreeView */
+.tree-view {
+    -fx-background-color: white;
+    -fx-border-color: transparent;
+}
+.tree-cell:focused {
+    -fx-background-insets: 0;
+}
